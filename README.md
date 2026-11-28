@@ -1,3 +1,10 @@
+<!-- PAI-SG-LINKS:BEGIN -->
+## Project Links
+
+- [Project Portal](https://statera-workshop.github.io/#repo-seg_instance_transformer_mask2former)
+- [Statera Workshop Portal](https://statera-workshop.github.io/)
+<!-- PAI-SG-LINKS:END -->
+
 # SEG_Instance_Transformer_Mask2Former
 
 **Mask2Former - instance segmentation (Transformer) - training and test evaluation**
